@@ -1,0 +1,39 @@
+# Dataset files (1 GB enwik9 & slices)
+enwik9
+enwik9.zip
+enwik8
+enwik8.zip
+enwik7
+
+# Compiled binaries and shared libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+prep
+phase3_rans
+bpe_codec
+p3_token_rans
+
+# Temporary and encoded artifacts
+_tmp_*
+*.bin
+*.hpr*
+*.p3*
+*.zst
+*.xz
+*.bz2
+*.dec
+*.u16
+*.art
+
+# Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
