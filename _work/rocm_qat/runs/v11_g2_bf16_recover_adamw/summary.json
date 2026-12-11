@@ -1,0 +1,21 @@
+{
+ "bed_dir": "\\\\wsl.localhost\\Ubuntu\\home\\william_choi-kim\\hutter_work\\bed_full",
+ "phase": "bf16",
+ "opt": "adamw",
+ "batch_size": 12,
+ "teacher_baseline": {
+  "bpb_teacher_strat": 1.4934715941488215,
+  "tok_strat": 263266
+ },
+ "init_hist": null,
+ "recovery": [
+  {
+   "step": 100,
+   "bpb_strat": 1.5006994273283685,
+   "delta_bpb_strat": 0.007227833179547005,
+   "est_stream_strat": 220132.01259956174,
+   "tok_per_s": 7780.365117194928,
+   "is_best": true
+  }
+ ]
+}

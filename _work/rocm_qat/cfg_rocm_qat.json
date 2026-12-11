@@ -1,0 +1,45 @@
+{
+ "overrides": {
+  "n_key_value_heads": 1,
+  "value_embedding_pattern": [
+   null,
+   null,
+   null,
+   0,
+   null,
+   null,
+   null,
+   1,
+   null,
+   null,
+   null,
+   2,
+   null,
+   null,
+   null,
+   3
+  ],
+  "d_mlp": 1024,
+  "skip_connections": false,
+  "token_embedding_connections": false,
+  "prior_logit_mixing": true,
+  "window_size": 2048,
+  "attention_implementation": "sdpa"
+ },
+ "arch": {
+  "attnres": {
+   "mode": "replace",
+   "block": 2,
+   "impl": "stack"
+  }
+ },
+ "seed": 1,
+ "ve_sentinel": "clamp",
+ "fastmuon": true,
+ "name": "rocm_qat_roundtrip",
+ "phase": "qat",
+ "epochs": 1,
+ "lr": 0.0005,
+ "scale_steps": 256,
+ "fakequant": true
+}

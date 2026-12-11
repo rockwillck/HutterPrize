@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Solo uncontended Core-0 timing calibration for baseline cmix_p0 up to 35,000,463 B
+D="$HOME/hutter_work/runs/solo_base_35m"
+rm -rf "$D" && mkdir -p "$D"
+cd "$D"
+cp -f ~/hutter_work/bed/.dict .dict
+cp -f ~/hutter_work/bed/censpruef_vs3.bin .vs3
+cp -f ~/hutter_work/src/weights-poc8m_w2048_tf2t3_pruned_v5k_np2.c5 weights-poc8m_w2048_tf2t3_pruned_v5k_np2.c5
+
+unset CMX_SEMKEY2 CMX_FW_BLOCKS BITL_SEQ CMX_FX_LAZY CMX_ZVAR CMX_Z3LR CMX_SEMIN CMX_WL_MIXGRAD CMX_WL_TEXT CMX_FXLS CMX_SEMKEYS || true
+export CMX_STOP_AT="35000463"
+export CMX_LOG_EVERY="5000000"
+export CMX_AT="15282095,19432272,25000271,29999931,35000463"
+export OMP_NUM_THREADS=1
+
+echo "[solo_base_35m] core=0 bin=~/hutter_work/bin/cmix_p0 start=$(date)" > run.log
+/usr/bin/time -v taskset -c 0 ~/hutter_work/bin/cmix_p0 -n ~/hutter_work/bed/censpruef_strom.bin ./aus >> run.log 2>&1
+rc=$?
+echo "[solo_base_35m] FINISHED rc=$rc $(date)" >> run.log
+rm -f ppm.page aus
+grep -E "CMX |CMXMARK|CMX stop|Maximum resident" run.log || true

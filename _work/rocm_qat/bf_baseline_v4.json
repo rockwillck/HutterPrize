@@ -1,0 +1,23 @@
+{
+ "brainfreeze_u8_ep4": {
+  "bpb_strat_uncut": 1.457054,
+  "tok_strat": 197369,
+  "bpb_front_uncut": 1.366824,
+  "tok_front": 115686,
+  "hist": {
+   "z_pct": 26.13,
+   "tot": 9241392
+  },
+  "qrow_counts": {
+   "1": 101,
+   "7": 39250,
+   "3": 4
+  }
+ },
+ "mega_teacher_100m_e24": {
+  "bpt_8doc_strat": 1.4591950088130452,
+  "tok_8doc": 78968,
+  "b4_t2048_tok_per_s": 3572.3205380083928,
+  "peak_vram_gb": 1.740234375
+ }
+}

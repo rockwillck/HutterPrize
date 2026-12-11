@@ -1,0 +1,68 @@
+{
+ "bed_dir": "\\\\wsl.localhost\\Ubuntu\\home\\william_choi-kim\\hutter_work\\bed_full",
+ "phase": "bf16",
+ "opt": "fastmuon",
+ "batch_size": 8,
+ "seq_len": 2048,
+ "teacher_baseline": {
+  "bpb_teacher_strat": 1.455299833410582,
+  "tok_strat": 197369,
+  "bpb_teacher_front": 1.3646606943306998,
+  "tok_front": 115686
+ },
+ "init_hist": null,
+ "recovery": [
+  {
+   "step": 50,
+   "bpb_strat_uncut": 1.4574208522190564,
+   "delta_bpb_strat_uncut": 0.002121018808474373,
+   "bpb_front_uncut": 1.3671079272396953,
+   "delta_bpb_front_uncut": 0.0024472329089955114,
+   "est_stream_uncut": 87853.3869630755,
+   "EST_S_UNCUT": 87853.3869630755,
+   "tok_per_s": 2401.7987599635735,
+   "peak_alloc_gb": 14.660791397094727,
+   "peak_res_gb": 15.2734375,
+   "is_best": true
+  },
+  {
+   "step": 100,
+   "bpb_strat_uncut": 1.4572530719507482,
+   "delta_bpb_strat_uncut": 0.001953238540166158,
+   "bpb_front_uncut": 1.3675176424040965,
+   "delta_bpb_front_uncut": 0.002856948073396648,
+   "est_stream_uncut": 80903.86592273516,
+   "EST_S_UNCUT": 80903.86592273516,
+   "tok_per_s": 2579.601258731596,
+   "peak_alloc_gb": 14.770944595336914,
+   "peak_res_gb": 15.28125,
+   "is_best": true
+  },
+  {
+   "step": 150,
+   "bpb_strat_uncut": 1.4563342154705887,
+   "delta_bpb_strat_uncut": 0.0010343820600067222,
+   "bpb_front_uncut": 1.3669194284267474,
+   "delta_bpb_front_uncut": 0.0022587340960475988,
+   "est_stream_uncut": 42844.489177726085,
+   "EST_S_UNCUT": 42844.489177726085,
+   "tok_per_s": 2598.5930568695285,
+   "peak_alloc_gb": 14.770944595336914,
+   "peak_res_gb": 15.28125,
+   "is_best": true
+  },
+  {
+   "step": 200,
+   "bpb_strat_uncut": 1.4558770910097836,
+   "delta_bpb_strat_uncut": 0.0005772575992015749,
+   "bpb_front_uncut": 1.3663229864210542,
+   "delta_bpb_front_uncut": 0.0016622920903544003,
+   "est_stream_uncut": 23910.22419858219,
+   "EST_S_UNCUT": 23910.22419858219,
+   "tok_per_s": 2638.9841950812565,
+   "peak_alloc_gb": 14.770944595336914,
+   "peak_res_gb": 15.28125,
+   "is_best": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "bed_dir": "\\\\wsl.localhost\\Ubuntu\\home\\william_choi-kim\\hutter_work\\bed_full",
+ "phase": "bf16",
+ "opt": "adamw",
+ "batch_size": 8,
+ "seq_len": 2048,
+ "teacher_baseline": {
+  "bpb_teacher_strat": 1.455299833410582,
+  "tok_strat": 197369,
+  "bpb_teacher_front": 1.3646606943306998,
+  "tok_front": 115686
+ },
+ "init_hist": null,
+ "recovery": [
+  {
+   "step": 100,
+   "bpb_strat_uncut": 1.4795014693471078,
+   "delta_bpb_strat_uncut": 0.0242016359365258,
+   "bpb_front_uncut": 1.3929992220029825,
+   "delta_bpb_front_uncut": 0.02833852767228273,
+   "est_stream_uncut": 1002440.7509146165,
+   "EST_S_UNCUT": 1002440.7509146165,
+   "tok_per_s": 2134.8766528526185,
+   "peak_alloc_gb": 14.717641830444336,
+   "peak_res_gb": 15.349609375,
+   "is_best": true
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "bed_dir": "\\\\wsl.localhost\\Ubuntu\\home\\william_choi-kim\\hutter_work\\bed_full",
+ "phase": "qat",
+ "opt": "adamw",
+ "batch_size": 8,
+ "seq_len": 2048,
+ "teacher_baseline": {
+  "bpb_teacher_strat": 1.455299833410582,
+  "tok_strat": 197369,
+  "bpb_teacher_front": 1.3646606943306998,
+  "tok_front": 115686
+ },
+ "init_hist": {
+  "tot": 9241392,
+  "z": 2415578,
+  "z_pct": 26.13868127225855,
+  "a1": 1667521,
+  "a2": 2525224,
+  "a3": 847040,
+  "a4": 706126,
+  "a56": 544806,
+  "a7": 535097
+ },
+ "recovery": [
+  {
+   "step": 400,
+   "hist": {
+    "tot": 9241392,
+    "z": 2414687,
+    "z_pct": 26.129039867587046,
+    "a1": 1663947,
+    "a2": 2525925,
+    "a3": 851043,
+    "a4": 705621,
+    "a56": 545457,
+    "a7": 534712
+   },
+   "bpb_strat_uncut": 1.4674723338808708,
+   "delta_bpb_strat_uncut": 0.012172500470288838,
+   "bpb_front_uncut": 1.3772338958005799,
+   "delta_bpb_front_uncut": 0.012573201469880058,
+   "est_stream_uncut": 504189.49131983845,
+   "delta_c5": -267734,
+   "EST_S_UNCUT": -31278.508680161554,
+   "tok_per_s": 2137.203655962129,
+   "peak_alloc_gb": 18.399011611938477,
+   "peak_res_gb": 19.45703125,
+   "is_best": true,
+   "readback": true,
+   "cos_xn": 0.9898477089995611,
+   "cos_hsc": 0.9914602403908367,
+   "mse_xn": 0.02030447647451038,
+   "mse_hsc": 0.017079408571430525,
+   "hid_tok": 78968,
+   "c5_bytes": 3476895,
+   "c6_bytes": 3476895,
+   "K_bytes": 20349,
+   "dead_kda": 28,
+   "zeroed_attn": 0,
+   "pruned_mlp_per_layer": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pruned_mlp_total": 0
+  }
+ ]
+}

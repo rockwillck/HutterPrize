@@ -1,0 +1,68 @@
+{
+ "bed_dir": "\\\\wsl.localhost\\Ubuntu\\home\\william_choi-kim\\hutter_work\\bed_full",
+ "phase": "qat",
+ "opt": "adamw",
+ "batch_size": 12,
+ "teacher_baseline": {
+  "bpb_teacher_strat": 1.4934715941488215,
+  "tok_strat": 263266
+ },
+ "init_hist": {
+  "tot": 9241392,
+  "z": 2400182,
+  "z_pct": 25.97208299355768,
+  "a1": 22195,
+  "a2": 3166342,
+  "a3": 573464,
+  "a4": 1226203,
+  "a56": 955502,
+  "a7": 897504
+ },
+ "recovery": [
+  {
+   "step": 15,
+   "hist": {
+    "tot": 9241392,
+    "z": 2399932,
+    "z_pct": 25.969377773391713,
+    "a1": 22915,
+    "a2": 3166701,
+    "a3": 573915,
+    "a4": 1226767,
+    "a56": 957873,
+    "a7": 893289
+   },
+   "bpb_strat": 1.4920445925008017,
+   "delta_bpb_strat": -0.0014270016480197878,
+   "est_stream_strat": -43460.98435840973,
+   "delta_c5": 1695,
+   "EST_S_STRAT": -40070.98435840973,
+   "tok_per_s": 1200.815550212565,
+   "is_best": true,
+   "readback": true,
+   "c5_bytes": 3746324,
+   "K_bytes": 20349,
+   "dead_kda": 28,
+   "zeroed_attn": 0,
+   "pruned_mlp_per_layer": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "pruned_mlp_total": 0
+  }
+ ]
+}
